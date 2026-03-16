@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variable score</title>
+  </head>
+  <body>
+    <p id="result"></p>
+    <script>
+      let score = +prompt("What is score?");
+      if (score >= 90) {
+        document.getElementById("result").innerHTML = "Excellent";
+      } else if (score >= 70) {
+        document.getElementById("result").innerHTML = "Good";
+      } else if (score >= 50) {
+        document.getElementById("result").innerHTML = "Pass";
+      } else {
+        document.getElementById("result").innerHTML = "Fail";
+      }
+    </script>
+  </body>
+</html>

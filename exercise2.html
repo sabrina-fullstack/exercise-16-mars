@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>plages de valeurs (entre X et Y).</title>
+  </head>
+  <body>
+    <p id="result"></p>
+    <script>
+      let age = +prompt("What is age ?");
+      if (age < 13) {
+        document.getElementById("result").innerHTML = "Child";
+      } else if (age >= 13 && age <= 19) {
+        document.getElementById("result").innerHTML = "Teenager";
+      } else if (age >= 20 && age <= 64) {
+        document.getElementById("result").innerHTML = "Adult";
+      } else {
+        document.getElementById("result").innerHTML = "Senior";
+      }
+    </script>
+  </body>
+</html>
