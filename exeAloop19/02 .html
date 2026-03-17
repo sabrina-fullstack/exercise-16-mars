@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Factorielle</title>
+  </head>
+  <body>
+    <input type="number" id="numInput" />
+    <button onclick="check()">Calculer</button>
+    <p id="result"></p>
+    <script>
+      function check() {
+        // Étape 1 — lire le nombre tapé par l'utilisateur
+        let number = +document.getElementById("numInput").value;
+        // Étape 2 — préparer le calcul
+        let result = 1;
+        // Étape 3 — la boucle qui multiplie
+        for (let i = 1; i <= number; i++) {
+          result = result * i;
+          // Étape 4 — afficher le résultat
+        }
+        document.getElementById("result").innerHTML = result;
+      }
+    </script>
+  </body>
+</html>
+<!-- Ce que l'exercice demande : -->
+
+<!-- Exercise ; L'utilisateur tape un nombre — par exemple 5
+Il clique sur le bouton "Calculer"
+La page affiche 120 (= 1 x 2 x 3 x 4 x 5) -->
+<!-- ========================================== -->
+<!-- Pour expliquer la factorielle cest comme 
+1 x 2 = 2
+2 x 3 = 6
+6 x 4 = 24
+24 x 5 = 120
+
+for (let i = 1; i <= n; i++) {
+          result = result * i;
+
+         1 = 1*++ 2 =2
+         2 = 2*++3 =6
+         3 = 6* ++4 =24 -->
+
+         <!-- ✅ Utiliser une variable result = 1 pour accumuler une multiplication
+✅ result = result * i pour multiplier à chaque tour
+✅ Afficher le résultat après la boucle et pas dedans -->

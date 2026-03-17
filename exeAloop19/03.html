@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fizz buzz</title>
+  </head>
+  <body>
+    <!-- <p id="result"></p> doit etre ecrit par defaut avant le script -->
+    <p id="result"></p>
+    <script>
+      // Let i = nom de la variable i, =1 le compte de la boucle commence a 1; i <= 100 et s'arrete a 100 ; i++ cest i+1 tu comptes de 1 en 1
+      for (let i = 1; i <= 30; i++) {
+        // La condition est que tous les chiffres qui se multuplient par 5 secrivent en gras , donc (i % 5 === 0) est le code par defaut de tous les chiffres divisible par 5
+        if (i % 3 === 0 && i % 5 === 0) {
+          // C'est le document 1 qui demande d'ecrire' 5 en gras
+          document.getElementById("result").innerHTML += "FizzBuzz" + "<br>";
+        } else if (i % 3 === 0) {
+          // C'est le document 1 qui demande d'ecrire' 5 en gras
+          document.getElementById("result").innerHTML += "Fizz" + "<br>";
+        } else if (i % 5 === 0) {
+          // C'est le document 1 qui demande d'ecrire' 5 en gras
+          document.getElementById("result").innerHTML += "Buzz" + "<br>";
+        } else {
+          document.getElementById("result").innerHTML += +i + "<br>";
+        }
+      }
+    </script>
+  </body>
+</html>
+<!-- Exercice 3 — FizzBuzz
+
+Pour les nombres de 1 à 30, affiche :
+
+"Fizz" si le nombre est divisible par 3
+"Buzz" si le nombre est divisible par 5
+"FizzBuzz" si le nombre est divisible par 3 ET par 5
+Le nombre lui-même sinon -->
